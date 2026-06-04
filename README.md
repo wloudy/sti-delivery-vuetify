@@ -37,3 +37,6 @@ npm run preview
 - Vue 3
 - Vuetify 4
 - Vite
+
+# sti-delivery-vuetify
+
